@@ -29,7 +29,7 @@ Work the **frontier**: the tickets that are `ready-for-agent` and whose every `B
 Set its `Status:` line to `claimed` and save the file before you touch any code.
 
 ### 2. Build it
-Call the `run` skill with this ticket as the task, telling it **briefing held** and handing over what the plan's briefing settled. Its "Run steps" are the work, its "Files touched" are the scope, and its debrief folds into the plan's.
+Call the `run` skill with this ticket as the task, telling it **briefing held**, handing over what the plan's briefing settled, and telling it that you commit and push at step 5. Its "Run steps" are the work, its "Files touched" are the scope, and its debrief folds into the plan's.
 
 At `run`'s review step, the fixed point is the commit the plan started from, and the spec is `spec.md` plus the tickets resolved so far, so the diff and the spec cover the same work. Settle its findings by the **must be solved** rule above. For a break that stood before the plan, that rule takes the place of `run`'s.
 
@@ -39,9 +39,12 @@ Take the check items from this ticket one by one and verify each one really pass
 - A check item that will not pass means the ticket is not done. Fix it. Only when no fix is in your reach, set its `Status:` line to `ready-for-human`, name the failing item in the file, and work the frontier again. The plan carries on without it, and the ticket lands in the debrief
 
 ### 4. Resolve the ticket
-Set its `Status:` line to `resolved`, then work the frontier again.
+Set its `Status:` line to `resolved`.
 
-**Done when**: every check item in the ticket carries a named test or run that verifies it, `run`'s review came back clean, and the ticket reads `resolved`.
+### 5. Commit and push
+Call the `git-push` skill, so the ticket's code and its `resolved` status land in one commit on the branch. Then work the frontier again.
+
+**Done when**: every check item in the ticket carries a named test or run that verifies it, `run`'s review came back clean, the ticket reads `resolved`, and its commit is pushed.
 
 ## Debrief
 When the frontier runs dry, call the `debrief` skill to close the plan.

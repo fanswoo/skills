@@ -41,11 +41,17 @@ Both stop at a report and hand it back to you. Work each report to empty:
 - A break your own change brought in — take the fix, carry it out, then run that check again
 - A break that was already standing before you started — leave it standing and write it into the debrief; a refactor outside the task comes back later as its own task
 
-## 3. Debrief
+## 3. Commit and push
 
-Call the `debrief` skill to close.
+Call the `git-push` skill to commit every change and push the branch. Skip this step when another skill called you: the caller commits and pushes when its own run closes.
 
-**Done when**: the whole suite has run green, and every finding from step 2 is either fixed or standing in the debrief.
+Done when `git status` shows a clean tree, in sync with its remote.
+
+## 4. Debrief
+
+Call the `debrief` skill to close, and name the commit and the branch it went to under **Built**.
+
+**Done when**: the whole suite has run green, every finding from step 2 is either fixed or standing in the debrief, and the work is committed and pushed.
 
 ## House rules
 
