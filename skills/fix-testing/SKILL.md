@@ -40,6 +40,12 @@ Take the verdicts one at a time, re-running that test file and its `Also run` ch
 
 Done when the suite is green and every test still asserts as much as it did before.
 
+## 4. Commit and push
+
+Call the `git-push` skill to commit every change and push the branch. Skip this step when another skill called you: the caller commits and pushes when its own run closes.
+
+Done when `git status` shows a clean tree, in sync with its remote, and you have told the user the commit and the branch it went to.
+
 ## House rules
 
 - The back office runs Filament v5; look up its testing helpers before you change a back-office test

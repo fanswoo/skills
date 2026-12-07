@@ -191,7 +191,7 @@ All four are `disable-model-invocation: true` — you invoke them, Claude never 
 | `filament-check` | Reviewing Filament code against the project's conventions |
 | `tailwindcss-development` | Any styling, CSS, or class change (Tailwind v4) |
 | `frontend-design` | Building web components, pages, or applications |
-| `git-push` | "commit", "push", "git push" |
+| `git-push` | "commit", "push", "git push" — and called by `run`, `fix`, `fix-testing`, and `plan-run` when their work is done |
 | `human-docs` | Writing or rewriting a document a person follows — a setup guide, how-to, runbook — as steps only, with no filler |
 | `install-dependencies` | Pulling in the upstream skills the ones above call into |
 | `briefing` | Called by the ones above, never by you — the one opening interview, and the bar for what may interrupt a run after it |

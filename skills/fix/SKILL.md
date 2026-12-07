@@ -39,6 +39,12 @@ Call `solid-check` on the classes or namespaces you touched, and work its report
 
 Done when every finding is accounted for: fixed, or raised with the user.
 
+## 4. Commit and push
+
+Call the `git-push` skill to commit every change and push the branch. Skip this step when another skill called you: the caller commits and pushes when its own run closes.
+
+Done when `git status` shows a clean tree, in sync with its remote, and you have told the user the commit and the branch it went to.
+
 ## House rules
 
 - When it fits, use PHP Attribute and Laravel Attribute in place of the old way

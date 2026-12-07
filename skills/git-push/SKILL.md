@@ -1,6 +1,6 @@
 ---
 name: git-push
-description: Commit and push. Use when the user says "commit", "push", or "git push".
+description: Commit and push. Use when the user says "commit", "push", or "git push", or when another skill needs to commit and push its finished work.
 ---
 
 # Git Commit and Push
@@ -21,7 +21,7 @@ If the tree is already clean, tell the user "There are no changes to commit" and
 Run these three as one action, straight through:
 - `git add -A` — every change goes in: staged edits, unstaged edits, and untracked files alike
 - `git commit -m "message"`
-- `git push` — the current branch, as it stands
+- `git push -u origin HEAD` — the current branch, as it stands; `-u` sets its upstream when the branch is new
 
 Secrets stay out of the commit: if the survey turned up `.env`, keys, or credential files, `git reset` those paths after staging and name them to the user.
 
